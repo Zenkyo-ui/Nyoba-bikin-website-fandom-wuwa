@@ -1,0 +1,6 @@
+{
+  "name": "Wuthering Waves Fandom Database",
+  "description": "An interactive, highly polished database and game helper for Wuthering Waves (WuWa). Explore Resonators by Elements & Weapons, navigate latest events, and learn the Echo system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
